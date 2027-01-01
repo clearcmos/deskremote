@@ -121,7 +121,7 @@ dependencies {
     implementation("androidx.datastore:datastore-preferences:1.3.0")
 
     // Kotlin Serialization for JSON
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
     // OkHttp for HTTP requests
     implementation("com.squareup.okhttp3:okhttp:5.4.0")
